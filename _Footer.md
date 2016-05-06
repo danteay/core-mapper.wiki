@@ -1,1 +1,1 @@
-[Regresar al inicio](https://github.com/danteay/CorePHPMapper/wiki)
+[Ir al inicio](https://github.com/danteay/CorePHPMapper/wiki)
