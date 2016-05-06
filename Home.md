@@ -1,23 +1,48 @@
 # CorePHP Mapper Wiki
-* [Requerimientos]
-* [Instalacion]
+* [Requerimientos]()
+* [Instalacion]()
 
 ## El nucleo, CorePHP
+* [Estructura del proyecto]()
 
 ### Clases del nucleo
-* [Introduccion]
-* [Clase Conexion]
-* [Clase CriptSeg]
-* [Clase DirectoryUtils]
-* [Clase MailUtils]
-* [Clase PasswordGenerator]
-* [Clase SessionUtils]
+* [Introduccion]()
+* [Clase Conexion]()
+* [Clase CriptSeg]()
+* [Clase DirectoryUtils]()
+* [Clase MailUtils]()
+* [Clase PasswordGenerator]()
+* [Clase SessionUtils]()
 
 ### Librerias y clases abstractas
-* [Introduccion]
-* [ModelDefinition]
-* [AdminInterface]
+* [Introduccion]()
+* [ModelDefinition]()
+* [AdminInterface]()
 
 ### Utilidades del nucleo
-* [Introduccion]
-* [Validations]
+* [Introduccion]()
+* [Validations]()
+
+## Los modelos de CorePHP Mapper
+* [Introduccion]()
+* [Generando el mapeo]()
+
+### Detalle de los modelos
+* [Introducction]()
+* [Clase QueryMap]()
+
+#### Funciones de los modelos
+* [__constrcut]()
+* [initConexion]()
+* [getItem]()
+* [getAllItems]()
+* [insertItem]()
+* [updateItem]()
+* [deleteItem]()
+* [getLastItem]()
+
+#### Funciones especiales de los modelos
+* [getItemByUser]()
+* [getItemByPassword]()
+* [getItemByForeignkey]()
+* [Custom Functions]()
