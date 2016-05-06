@@ -1,5 +1,5 @@
 # CorePHP Mapper Wiki
-* [Requerimientos]()
+* [Requerimientos](https://github.com/danteay/CorePHPMapper/wiki/Requerimientos)
 * [Instalacion]()
 
 ## El nucleo, CorePHP
