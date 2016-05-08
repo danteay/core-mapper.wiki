@@ -1,3 +1,6 @@
+# CorePHP Mapper
+CorePHP Mapper es una serie de scripts que te permiten abstraer de una base de datos, sus tablas y campos, trasformandolas en Clases PHP para su facil manipulacion.
+
 # CorePHP Mapper Wiki
 * [Requerimientos](https://github.com/danteay/CorePHPMapper/wiki/Requerimientos)
 * [Instalacion]()
