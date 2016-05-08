@@ -3,7 +3,7 @@ CorePHP Mapper es una serie de scripts que te permiten abstraer de una base de d
 
 # CorePHP Mapper Wiki
 * [Requerimientos](https://github.com/danteay/CorePHPMapper/wiki/Requerimientos)
-* [Instalacion]()
+* [Instalacion](https://github.com/danteay/CorePHPMapper/wiki/Instalacion)
 
 ## El nucleo, CorePHP
 * [Estructura del proyecto]()
